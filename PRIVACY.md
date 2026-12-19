@@ -12,7 +12,7 @@ With the member's OAuth consent, the app requests only physiological cycles, rec
 
 ## Initial verification and storage
 
-During the initial API verification, the app will read a limited sample on the owner's Mac and compare it with the owner's existing CSV export. API responses and OAuth tokens will remain on that Mac and will not be published in source code, CI, logs or portfolio demonstrations. The app will not upload data obtained through this API to its cloud dashboard during this verification. Tokens used for the verification will be deleted when the test ends.
+During API verification, the app will first read a limited sample and may then read the period already represented in the owner's existing CSV export to check historical coverage. These read-only comparisons run on the owner's Mac. API responses and OAuth tokens remain in memory during each test and will not be published in source code, CI, logs or portfolio demonstrations. The app will not upload data obtained through this API to its cloud dashboard during this verification. Tokens used for the verification will be discarded when each test ends.
 
 The dashboard's existing manual CSV import is a separate workflow. Any later change to API-based cloud storage or retention will require an updated policy and a separate review before activation.
 
