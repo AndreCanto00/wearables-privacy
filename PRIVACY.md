@@ -1,10 +1,10 @@
-# Allenamento e recupero — Privacy Policy
+# Training and Recovery — Privacy Policy
 
-Last updated: 19 December 2026
+Last updated: 20 December 2026
 
 ## Purpose and controller
 
-Allenamento e recupero is a private, single-user training and recovery dashboard operated by its owner for personal use. It is not a public service for other WHOOP members.
+Training and Recovery is a private, single-user training and recovery dashboard operated by its owner for personal use. It is not a public service for other WHOOP members.
 
 ## WHOOP access
 
