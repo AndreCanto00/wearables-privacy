@@ -24,7 +24,14 @@ The first manual sync stored an API snapshot as a private candidate. After valid
 
 ## Sharing, AI and deletion
 
-WHOOP API data will not be shared with other users or used to develop, test, train or improve AI systems. Portfolio examples and AI benchmarks use synthetic data only.
+WHOOP API data will not be shared with other users or sent to external AI providers. Public portfolio examples and AI benchmarks use synthetic data only.
+
+As the only user, the owner has authorized two private uses of their own data:
+
+- **Forecast.** The private dashboard applies a small, already trained regression model to the owner's heart rate variability history to estimate the value for the next night. It compares recent estimates with the measured values and shows the error to the owner. This runs inside the private Google Cloud service.
+- **Personal model.** The owner may train and test small forecasting models on their own history, on their own computer. A personal model may run only in the private dashboard. The training data, the resulting model and its results are not published or shared.
+
+The estimates are for personal information only and are not medical advice. Deleting the stored data also requires deleting any personal model made from it.
 
 The owner can revoke the app's authorization in WHOOP. The sync job can be stopped, and stored API snapshots and token versions must be deleted if access ends. The deletion procedure for active and candidate API snapshots has been tested with synthetic data. It clears the active pointers before removing all API snapshots and token versions; the private web service then shows no WHOOP data.
 
