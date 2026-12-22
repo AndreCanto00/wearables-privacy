@@ -12,7 +12,7 @@ With the owner's OAuth consent, the app requests access to physiological cycles,
 
 ## Local authorization and former CSV import
 
-The WHOOP API is the app's only WHOOP source. Manual CSV import was removed on 22 December 2026. Snapshots from earlier CSV imports remain stored in the owner's private Firestore database until the owner deletes them; the app no longer reads them.
+The WHOOP API is the app's only WHOOP source. Manual CSV import was removed on 22 December 2026. The stored snapshot from the earlier CSV import was permanently deleted from the owner's private Firestore database on the same day.
 
 The initial `offline` OAuth setup saved a refresh token in a private file on the owner's Mac with restricted permissions. After the owner approved the cloud transfer, that initial token was uploaded to Secret Manager and rotated by the sync job. The initial local file must not be used for further refreshes.
 
@@ -26,6 +26,6 @@ The first manual sync stored an API snapshot as a private candidate. After valid
 
 WHOOP API data will not be shared with other users or used to develop, test, train or improve AI systems. Portfolio examples and AI benchmarks use synthetic data only.
 
-The owner can revoke the app's authorization in WHOOP. The sync job can be stopped, and stored API snapshots and token versions must be deleted if access ends. The deletion procedure for active and candidate API snapshots has been tested with synthetic data. It clears the active pointers before removing all API snapshots and token versions; the private web service then shows no WHOOP data. Snapshots from earlier CSV imports are deleted separately.
+The owner can revoke the app's authorization in WHOOP. The sync job can be stopped, and stored API snapshots and token versions must be deleted if access ends. The deletion procedure for active and candidate API snapshots has been tested with synthetic data. It clears the active pointers before removing all API snapshots and token versions; the private web service then shows no WHOOP data.
 
 To ask about this app or request deletion, [open a support issue](https://github.com/AndreCanto00/wearables-privacy/issues/new) without including health data or credentials. Because this app has one user, the owner can also delete the local setup token directly.
